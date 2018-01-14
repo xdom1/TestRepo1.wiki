@@ -1,1 +1,1 @@
-Welcome to the TestRepo1 wiki!
+Witaj w wiki TestRepo1
